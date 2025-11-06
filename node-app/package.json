@@ -1,0 +1,19 @@
+{
+  "name": "node-app",
+  "version": "1.0.0",
+  "description": "AI.SEE Assessment - Node.js app for Weaviate + LangChain integration",
+  "type": "module",
+  "main": "setupWeaviate.js",
+  "scripts": {
+    "start": "node setupWeaviate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "langchain": "^0.2.0",
+    "@langchain/langgraph": "latest",
+    "weaviate-ts-client": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
